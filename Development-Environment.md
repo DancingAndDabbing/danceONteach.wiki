@@ -23,8 +23,21 @@ After installing, a good resource to look through would be the [Anaconda Documen
 
 The key tool that you will be using for Python environment management is [Conda](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html). 
 
-Using a command line terminal, create a Python development environment specifically for danceONteach by entering the following command: `conda create --name danceonteach python=3.10`
+Using a command line terminal, create a Python development environment specifically for danceONteach by entering the following command: `conda create --name danceonteach python=3.10`. This should create a new Python environment that has version 3.10 of Python included.
 
 Check the Python environments that are available to you with the following command: `conda info --envs`. The `danceonteach` environment should appear in the list.
 
 Activate the environment that you created by entering the following command: `conda activate danceonteach`
+
+
+### 2.3. Install packages within the Python environment
+
+You will need three packages to get started with danceONteach development with Quarto: _Jupyter_, _Matplotlib_, and _Plotly_. 
+Using the command line terminal (assuming you have activated the `danceonteach` environment), install each of these packages by entering the following commands:
+1. Jupyter: `conda install jupyter`
+2. Matplotlib: `conda install matplotlib`
+3. Plotly: `conda install plotly`
+
+Installing these packages may require other packages to be installed. Simply type in `y` (yes) when prompted within the terminal.
+
+After installing the packages, you can check that they are installed within your `danceonteach` environment through the following command: `conda list`
