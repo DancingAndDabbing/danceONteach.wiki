@@ -1,13 +1,30 @@
-Install Quarto by following the [installation instructions](https://quarto.org/docs/get-started/) on their website.
+# DanceONteach Development Environment Setup
 
-The main danceONteach development environment for Quarto is Jupyter. There is a tutorial [here](https://quarto.org/docs/get-started/hello/jupyter.html) to install and set up Jupyter as your Quarto development environment, but distributions can be iffy depending on your machine (particularly on Mac), so the instructions here will use Anaconda for environment management.
+The development environment used for **danceONteach** is [Quarto](https://quarto.org/docs/get-started/). This wiki page outlines the instructions and tools you will need to setup your Quarto development environment. Knowledge of working with command-line terminals is assumed.
 
-Install [Anaconda](https://www.anaconda.com/products/distribution/installation-success), which you will use to manage Python environments in your machine. After installing, a good resource to look through would be the [Anaconda Documentation User Guide](https://docs.anaconda.com/anaconda/user-guide/?utm_source=anaconda.com&utm_medium=individual-get-started), which has links to the different resources within the Anaconda Navigator. 
+
+
+## 1. Installing Quarto
+
+Install Quarto by following the [installation instructions](https://quarto.org/docs/get-started/) on the Quarto website.
+
+
+## 2. Setting up Python Environments and Jupyter
+
+The main development environment danceONteach uses for Quarto is Jupyter. There is a [tutorial](https://quarto.org/docs/get-started/hello/jupyter.html) to install and set up Jupyter as your Quarto development environment, but distributions can be iffy depending on your machine (particularly on Mac), so the instructions in this wiki will use Conda (through Anaconda) for environment management.
+
+### 2.1. Installing Anaconda
+
+Install [Anaconda](https://www.anaconda.com/products/distribution/installation-success), which includes Conda. You will use Conda to manage Python environments in your machine. 
+
+After installing, a good resource to look through would be the [Anaconda Documentation User Guide](https://docs.anaconda.com/anaconda/user-guide/?utm_source=anaconda.com&utm_medium=individual-get-started), which has links about the different resources within the Anaconda distribution. 
+
+### 2.2. Using Conda to create and manage environments
 
 The key tool that you will be using for Python environment management is [Conda](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html). 
 
-Create a Python development environment specifically for danceONteach by entering the following command: `conda create --name danceon`
+Using a command line terminal, create a Python development environment specifically for danceONteach by entering the following command: `conda create --name danceonteach python=3.10`
 
-Activate the environment that you created by entering the following command: `conda activate danceon`
+Check the Python environments that are available to you with the following command: `conda info --envs`. The `danceonteach` environment should appear in the list.
 
-(_You can check what environments are available to you with the following command:_ `conda info --envs`)
+Activate the environment that you created by entering the following command: `conda activate danceonteach`
