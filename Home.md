@@ -1,5 +1,5 @@
 Welcome to the **danceONteach** wiki!
 
-This wiki provides documentation for developing the danceONteach modules pages using Quarto.
+This wiki provides documentation for developing danceONteach pages using Quarto.
 
-1. [Development Environment](https://github.com/DancingAndDabbing/danceONteach/wiki/Development-Environment)
+1. [DanceONteach Development Environment Setup](https://github.com/DancingAndDabbing/danceONteach/wiki/Development-Environment-Setup)
