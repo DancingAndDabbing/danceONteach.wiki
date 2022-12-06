@@ -8,14 +8,16 @@ The development environment used for **danceONteach** is [Quarto](https://quarto
 
 Install Quarto by following the [installation instructions](https://quarto.org/docs/get-started/) on the Quarto website.
 
-After installing Quarto, proceed to the next step of the installation instructions (_Step 2: Choose your tool and get started_) and select _Jupyter_. This will redirect you to the [instructions/tutorial for installing and working with Jupyter](https://quarto.org/docs/get-started/hello/jupyter.html) for Quarto. You can read through the tutorial page, but that is not necessary at this point — read up until the [Rendering](https://quarto.org/docs/get-started/hello/jupyter.html#rendering) section, which will instruct you to download a Jupyter notebook file ("`hello.ipynb`"). 
+After installing Quarto, proceed to the next step of the installation instructions (_Step 2: Choose your tool and get started_) and select _Jupyter_. This will redirect you to the [instructions/tutorial for installing and working with Jupyter](https://quarto.org/docs/get-started/hello/jupyter.html) for Quarto. You can read through the tutorial page, but that is not necessary at this point — read up until the [Rendering](https://quarto.org/docs/get-started/hello/jupyter.html#rendering) section, which will instruct you to download a Jupyter notebook file (`hello.ipynb`). 
 
-Download the notebook file into a directory that you plan to use for danceONteach development. You will use that as a test file for the rest of the instructions in this wiki page.
+Download the notebook file into a directory (e.g., `danceONteach-dev`) that you plan to use for danceONteach development. You will use that as a test file for the rest of the instructions in this wiki page.
 
 
-## 2. Setting up Python Environments and Jupyter
+## 2. Setting up Python environments and Jupyter
 
-The main development environment danceONteach uses for Quarto is Jupyter. There is a [tutorial](https://quarto.org/docs/get-started/hello/jupyter.html) to install and set up Jupyter as your Quarto development environment, but distributions can be iffy depending on your machine (particularly on Mac), so the instructions in this wiki will use Conda (through Anaconda) for environment management.
+The main development environment danceONteach uses for Quarto is Jupyter. For danceONteach development, you will create a custom Python environment that will house all the necessary packages you will need for development. Having your custom Python environment dedicated for danceONteach development will enable you to keep development-specific packages within a "sandbox" without it affecting the rest of the Python installations/versions in your machine. 
+
+There is a [Quarto tutorial](https://quarto.org/docs/get-started/hello/jupyter.html) to install and set up Jupyter as your Quarto development environment, but distributions can be iffy depending on your machine (particularly on Mac), so the instructions in this wiki will use Conda (through Anaconda) for custom environment management.
 
 
 ### 2.1. Installing Anaconda
@@ -49,6 +51,12 @@ Installing these packages may require other packages to be installed. Simply typ
 After installing the packages, you can check that they are installed within your `danceonteach` environment through the following command: `conda list`
 
 
-## Running Jupyter within your Python environment
+## 3. Running Jupyter and rendering Quarto within your Python environment
 
-Using the terminal (still in the `danceonteach` environment, enter the following command to run Jupyter and open the `hello.ipynb` file.
+Using the terminal (still within the `danceonteach` environment), enter the following command to run Jupyter and open the `hello.ipynb` test notebook file: `python3 -m jupyter lab hello.ipynb` 
+
+This will open up a browser tab/window, run Jupyter Lab, and open the test notebook file within the Jupyter Lab instance — this instance will typically run from `localhost:8888`, but this can vary depending on your machine and available ports. Opening the Jupyter Lab instance in your browser indicates a successful installation and setup of your Quarto development environment!
+
+Rendering the raw `hello.ipynb` notebook test file into an HTML page can be done within Jupyter Lab in your browser. Follow the instructions in the [Quarto Jupyter tutorial page](https://quarto.org/docs/get-started/hello/jupyter.html#rendering) (read from the _Rendering_ section) for authoring, previewing, and rendering Quarto pages. 
+
+**IMPORTANT NOTE:** The instructions from the [Quarto Jupyter tutorial page](https://quarto.org/docs/get-started/hello/jupyter.html#rendering) will require you to create a new Terminal within Jupyer Lab to use for Quarto commands. When you do so, make sure to activate the Python environment you created (e.g., `danceonteach`) before entering your Quarto commands.
