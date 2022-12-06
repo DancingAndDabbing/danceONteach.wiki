@@ -1,0 +1,1 @@
+Install Quarto by following the installation instructions on https://quarto.org/docs/get-started/
