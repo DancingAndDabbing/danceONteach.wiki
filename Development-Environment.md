@@ -8,10 +8,15 @@ The development environment used for **danceONteach** is [Quarto](https://quarto
 
 Install Quarto by following the [installation instructions](https://quarto.org/docs/get-started/) on the Quarto website.
 
+After installing Quarto, proceed to the next step of the installation instructions (_Step 2: Choose your tool and get started_) and select _Jupyter_. This will redirect you to the [instructions/tutorial for installing and working with Jupyter](https://quarto.org/docs/get-started/hello/jupyter.html) for Quarto. You can read through the tutorial page, but that is not necessary at this point — read up until the [Rendering](https://quarto.org/docs/get-started/hello/jupyter.html#rendering) section, which will instruct you to download a Jupyter notebook file ("`hello.ipynb`"). 
+
+Download the notebook file into a directory that you plan to use for danceONteach development. You will use that as a test file for the rest of the instructions in this wiki page.
+
 
 ## 2. Setting up Python Environments and Jupyter
 
 The main development environment danceONteach uses for Quarto is Jupyter. There is a [tutorial](https://quarto.org/docs/get-started/hello/jupyter.html) to install and set up Jupyter as your Quarto development environment, but distributions can be iffy depending on your machine (particularly on Mac), so the instructions in this wiki will use Conda (through Anaconda) for environment management.
+
 
 ### 2.1. Installing Anaconda
 
@@ -19,11 +24,12 @@ Install [Anaconda](https://www.anaconda.com/products/distribution/installation-s
 
 After installing, a good resource to look through would be the [Anaconda Documentation User Guide](https://docs.anaconda.com/anaconda/user-guide/?utm_source=anaconda.com&utm_medium=individual-get-started), which has links about the different resources within the Anaconda distribution. 
 
+
 ### 2.2. Using Conda to create and manage environments
 
 The key tool that you will be using for Python environment management is [Conda](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html). 
 
-Using a command line terminal, create a Python development environment specifically for danceONteach by entering the following command: `conda create --name danceonteach python=3.10`. This should create a new Python environment that has version 3.10 of Python included.
+Using a command line terminal, navigate to the directory where you downloaded the Jupyter notebook test file from Step 1. Create a Python development environment specifically for danceONteach by entering the following command: `conda create --name danceonteach python=3.10`. This should create a new Python environment that has version 3.10 of Python included.
 
 Check the Python environments that are available to you with the following command: `conda info --envs`. The `danceonteach` environment should appear in the list.
 
@@ -41,3 +47,8 @@ Using the command line terminal (assuming you have activated the `danceonteach` 
 Installing these packages may require other packages to be installed. Simply type in `y` (yes) when prompted within the terminal.
 
 After installing the packages, you can check that they are installed within your `danceonteach` environment through the following command: `conda list`
+
+
+## Running Jupyter within your Python environment
+
+Using the terminal (still in the `danceonteach` environment, enter the following command to run Jupyter and open the `hello.ipynb` file.
