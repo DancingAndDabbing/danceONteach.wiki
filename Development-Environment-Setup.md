@@ -60,3 +60,26 @@ This will open up a browser tab/window, run Jupyter Lab, and open the test noteb
 Rendering the raw `hello.ipynb` test notebook file into an HTML page can be done within Jupyter Lab in your browser. Follow the instructions in the [Quarto Jupyter tutorial page](https://quarto.org/docs/get-started/hello/jupyter.html#rendering) (read from the _Rendering_ section) for authoring, previewing, and rendering Quarto pages. 
 
 **IMPORTANT NOTE:** The instructions from the [Quarto Jupyter tutorial page](https://quarto.org/docs/get-started/hello/jupyter.html#rendering) will require you to create a new Terminal within Jupyer Lab to use for Quarto commands. When you do so, make sure to activate the Python environment you created (e.g., `danceonteach`) before entering your Quarto commands: e.g., `conda activate danceonteach`
+
+
+## Summary and Important Commands
+
+1. Create a new Python development environment named `danceonteach` in Conda with Python version 3.10 included: `conda create --name danceonteach python=3.10`
+
+2. List the Python environments that are available to you: `conda info --envs`
+
+3. Activate the environment that you created: `conda activate danceonteach`
+
+4. Install packages in your Conda environment:
+
+    a. Jupyter: `conda install jupyter`
+
+    b. Matplotlib: `conda install matplotlib`
+
+    c. Plotly: `conda install plotly`
+
+5. List the installed packages in your Conda environment: `conda list`
+
+6. Run Jupyter and open the `hello.ipynb` test notebook file: `python3 -m jupyter lab hello.ipynb` 
+
+7. Press `ctrl` + `C` to shut down a Jupyter Notebook session in the terminal.
