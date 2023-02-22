@@ -83,3 +83,5 @@ Rendering the raw `hello.ipynb` test notebook file into an HTML page can be done
 6. Run Jupyter and open the `hello.ipynb` test notebook file: `python3 -m jupyter lab hello.ipynb` 
 
 7. Press `ctrl` + `C` to shut down a Jupyter Notebook session in the terminal.
+
+8. Render a Quarto notebook to a specific format (see [Rendering](https://quarto.org/docs/get-started/hello/jupyter.html#rendering) in the Quarto documentation for more formats): `quarto render hello.ipynb --to html`
